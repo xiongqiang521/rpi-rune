@@ -1,0 +1,10 @@
+[
+  { "t": 1.0, "key": "toggle-skills" },
+  { "t": 2.5, "key": "skill-1" },
+  { "t": 3.5, "key": "toggle-skill-enabled" },
+  { "t": 4.5, "key": "close-skills" },
+  { "t": 5.5, "key": "new-session" },
+  { "t": 9.0, "key": "prompt" },
+  { "t": 9.2, "paste": "Do not use any tools. List only the names of skills in your available_skills section. If there are none, reply exactly: none" },
+  { "t": 9.4, "key": "send" }
+]

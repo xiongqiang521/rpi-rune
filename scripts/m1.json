@@ -1,0 +1,5 @@
+[
+  { "t": 1.0, "key": "prompt" },
+  { "t": 1.2, "paste": "Second M1 prompt from Rune UI" },
+  { "t": 1.4, "key": "send" }
+]

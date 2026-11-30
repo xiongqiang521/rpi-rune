@@ -1,0 +1,5 @@
+[
+  { "t": 1.0, "key": "prompt" },
+  { "t": 1.2, "paste": "Create a file named m2-approval-pending.txt in the project root containing exactly: approval test. Use the write tool." },
+  { "t": 1.4, "key": "send" }
+]

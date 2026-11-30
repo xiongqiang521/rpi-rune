@@ -1,0 +1,6 @@
+[
+  { "t": 1.0, "key": "prompt" },
+  { "t": 1.2, "paste": "Use the edit tool to change tool-card.txt: replace the exact text 'tool card output' with 'edited by approval'. Then confirm the change." },
+  { "t": 1.4, "key": "send" },
+  { "t": 2.0, "key": "allow-session", "wait_s": 30 }
+]

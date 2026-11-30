@@ -1,0 +1,23 @@
+[package]
+name = "rpi-rune-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rpi-rune-host"
+path = "src/main.rs"
+
+[dependencies]
+rpi-rune-protocol = { path = "../../crates/protocol" }
+rpi-agent = { workspace = true }
+rpi-ai = { workspace = true }
+rpi-harness = { workspace = true }
+rpi-runtime = { workspace = true }
+rpi-tools = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }

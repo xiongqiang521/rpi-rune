@@ -1,0 +1,15 @@
+[package]
+name = "rpi-rune-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rpi-rune"
+path = "src/main.rs"
+
+[dependencies]
+rpi-rune-client = { path = "../../crates/client" }
+rpi-rune-protocol = { path = "../../crates/protocol" }
+rune = { workspace = true }
+serde_json = { workspace = true }

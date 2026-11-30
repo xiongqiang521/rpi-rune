@@ -1,0 +1,6 @@
+[
+  { "t": 1.0, "key": "new-session" },
+  { "t": 2.0, "key": "prompt" },
+  { "t": 2.2, "paste": "Create a file named clean-approval.txt in the project root containing exactly: clean approval. Use the write tool." },
+  { "t": 2.4, "key": "send" }
+]

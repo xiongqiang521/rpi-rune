@@ -1,0 +1,6 @@
+[
+  { "t": 1.0, "key": "new-session" },
+  { "t": 5.0, "key": "prompt" },
+  { "t": 5.2, "paste": "List the names of the skills available to you. Only list the names, or say none." },
+  { "t": 5.4, "key": "send" }
+]

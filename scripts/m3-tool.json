@@ -1,0 +1,6 @@
+[
+  { "t": 1.0, "key": "prompt" },
+  { "t": 1.2, "paste": "Create a file named tool-card.txt in the project root containing exactly: tool card output. Use the write tool." },
+  { "t": 1.4, "key": "send" },
+  { "t": 2.0, "key": "allow-session", "wait_s": 30 }
+]

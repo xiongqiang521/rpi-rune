@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/desktop",
+    "apps/host",
+    "crates/protocol",
+    "crates/client",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time", "sync"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+rpi-agent = { path = "../pi-rust/crates/rpi-agent" }
+rpi-ai = { path = "../pi-rust/crates/rpi-ai" }
+rpi-harness = { path = "../pi-rust/crates/rpi-harness" }
+rpi-runtime = { path = "../pi-rust/crates/rpi-runtime" }
+rpi-tools = { path = "../pi-rust/crates/rpi-tools" }
+futures = "0.3"
+# M0: local Rune checkout at ../rune-local-build (scripts/fetch-rune.ps1).
+# A release workspace switches this back to a pinned official git rev.
+rune = { path = "../rune-local-build/crates/rune" }
+
+[patch.crates-io]
+wgpu-hal = { path = "../rune-local-build/vendor/wgpu-hal" }
+winit = { path = "../rune-local-build/vendor/winit" }
+sctk-adwaita = { path = "../rune-local-build/vendor/sctk-adwaita" }
+accesskit_windows = { path = "../rune-local-build/vendor/accesskit_windows" }
+accesskit_macos = { path = "../rune-local-build/vendor/accesskit_macos" }
+accesskit_atspi_common = { path = "../rune-local-build/vendor/accesskit_atspi_common" }
+parley_engine = { path = "../rune-local-build/vendor/parley_engine" }
+naga = { path = "../rune-local-build/vendor/naga" }
